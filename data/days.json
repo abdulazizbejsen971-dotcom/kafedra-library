@@ -5,7 +5,13 @@
       "topics": [
         "КЭП 1.5"
       ],
-      "files": []
+      "files": [
+        {
+          "name": "Шпаргалка формулы к билету по промышленной электронике.pdf",
+          "path": "materials/2026-12-10/shpargalka-formuly-k-biletu-po-promyshlennoy-elektronike.pdf",
+          "size": 59175
+        }
+      ]
     }
   ]
 }
